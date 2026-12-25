@@ -1,10 +1,10 @@
 streamlit
 streamlit-webrtc
 av
-torch
-torchvision
+torch==2.4.1
+torchvision==0.19.1
 timm
-facenet-pytorch
+facenet-pytorch==2.6.0
 grad-cam
 opencv-python-headless
 numpy
