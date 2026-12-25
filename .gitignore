@@ -1,0 +1,6 @@
+data/
+outputs/
+venv/
+.venv/
+__pycache__/
+*.zip
